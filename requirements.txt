@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-text-splitters
+langchain-ollama
+langchain-community
+qdrant-client
+pypdf
+python-dotenv
+streamlit
